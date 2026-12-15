@@ -6,19 +6,33 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: cedar74.tidecanvas.top
+  server: api.14887277.xyz
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cedar74.tidecanvas.top
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /api/wash/v74-de
+    path: /session-ws
     headers:
-      Host: cedar74.tidecanvas.top
+      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  type: vless
+  server: api.14887277.xyz
+  port: 443
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bioton-trade.ru
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: ss
   server: 130.49.189.158
   port: 43558
@@ -32,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -39,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
